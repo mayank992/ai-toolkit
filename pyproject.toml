@@ -7,6 +7,7 @@ name = "ai-toolkit"
 version = "0.3.0"
 description = "Self-improving memory, rule visibility and portable setup for Claude Code"
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.9"
 dependencies = []  # stdlib only: hooks run under macOS /usr/bin/python3 (3.9)
 classifiers = [
