@@ -10,6 +10,8 @@ A Claude Code plugin that helps Claude stop repeating your corrections. It learn
 
 All three appear in one local, read-only dashboard (`ait ui`).
 
+![The dashboard's lessons page, showing the pipeline from captured pushback to injected lesson, filled with demo data](docs/images/dashboard.png)
+
 ## Install
 
 ```bash
@@ -44,3 +46,7 @@ This repo holds only code. Lessons live in your own private git repos, and only 
 - Features: [lessons](docs/features/lessons.md) · [rules](docs/features/rules.md) · [setup](docs/features/setup.md)
 - Reference: [CLI](docs/reference/cli.md) · [configuration](docs/reference/config.md)
 - [Decision records](docs/decisions/README.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
+
+## License
+
+[MIT](LICENSE)
