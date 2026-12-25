@@ -8,7 +8,7 @@ import unittest
 from support.lessons_env import ORG_REMOTE, Env
 from support.transcripts import assistant, text, tool, tool_result, user, write_transcript
 
-REPO_FILE = "active/repo-prod-gitlab-ui.sprinklr.com__team__web.md"
+REPO_FILE = "active/repo-gitlab.example-corp.com__team__web.md"
 SECRET = "ghp_" + "A1b2C3d4E5f6G7h8I9j0K1l2M3n4O5p6Q7r8"
 
 

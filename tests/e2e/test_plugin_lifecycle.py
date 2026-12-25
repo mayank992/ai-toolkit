@@ -97,7 +97,7 @@ class TestEndToEnd(unittest.TestCase):
 
         # Sync org store to a private bare remote; personal store gets nothing org-related.
         bare = os.path.join(self.e.home, "remote-org.git")
-        subprocess.run(["git", "init", "-q", "--bare", bare], check=True)
+        subprocess.run(["git", "init", "-q", "--bare", "-b", "main", bare], check=True)
         stores = self.e.config()["stores"]
         stores[0]["remote"] = bare
         self.e.set_config(stores=stores)
